@@ -1,8 +1,6 @@
 // [AI3] Az asszisztens (Claude) által írt kód; részletek: README.md
-// Az esettanulmány (7. fejezet) három érzékelési feladata csomópontként: Érzékelési feladat, Céltárgy és a körülmények.
-// Előzmény: a konzulensi átnézés 1.5 tétele (dolgozat/konzulensi-atnezes.md, 2026-11-29). Marcell döntése: „betölteném a
-// feladatokat, mert a konzulens kérte”. Az adatok a dolgozat 7. és 8. táblázatából valók (dolgozat/terv-7-fejezet.md);
-// a csomópontokat és az éleket Claude állította össze a relációtábla (R9–R12, R15, R16) alapján, Marcell ellenőrzi.
+// Az esettanulmány (6. fejezet) három érzékelési feladata csomópontként: Érzékelési feladat, Céltárgy és a körülmények.
+// Az adatok a dolgozat 11. és 12. táblázatából valók; a csomópontok és az élek a relációtábla (R9–R12, R15, R16) szerintiek.
 // Újrafuttatható (MERGE). Előfeltétel: a load.cypher már lefutott (Anyag, Elhelyezés, Megközelítési irány csomópontok).
 // Várt eredmény: 14 új csomópont és 27 új él (összesen 62 csomópont és 216 él).
 //
@@ -10,7 +8,7 @@
 // A 2. és a 3. feladatnál nincs mozgó céltárgysor, ezért sebesség és osztástávolság nincs megadva.
 // A „név” tulajdonság csak megjelenítésre való (az Aura gráfnézetéhez és a lekérdezés kimenetéhez), a modell attribútumai között nem szerepel.
 
-// 1. A cella közös körülményei (7. táblázat): mindhárom feladathoz ugyanaz a két csomópont tartozik (R16)
+// 1. A cella közös körülményei (11. táblázat): mindhárom feladathoz ugyanaz a két csomópont tartozik (R16)
 MERGE (v:Körülmény:VillamosCsatlakozásiKörnyezet {név: "a gyártócella villamos környezete"})
 SET v.tápfeszültségV = 24.0, v.áramnem = "DC", v.plcBemenetTípusa = "PNP", v.plcMegengedettKikapcsoltÁramMa = 1.5,
     v.csatlakozóMéret = "M12", v.csatlakozóKódolás = "A", v.érintkezőkSzáma = 3;
@@ -18,7 +16,7 @@ SET v.tápfeszültségV = 24.0, v.áramnem = "DC", v.plcBemenetTípusa = "PNP", 
 MERGE (kf:Körülmény:KörnyezetiFeltétel {név: "a gyártócella környezete"})
 SET kf.hőmérsékletMinC = 5.0, kf.hőmérsékletMaxC = 40.0;
 
-// 2. A három feladat a céltárgyával, a beépítési helyével és a beépítési geometriájával (8. táblázat)
+// 2. A három feladat a céltárgyával, a beépítési helyével és a beépítési geometriájával (12. táblázat)
 UNWIND [
   {azonosító: "ET-1", név: "1. alumínium munkadarab", távMm: 8.0, osztásMm: 24000.0,
    céltárgy: "alumínium munkadarab", anyag: "alumínium", méretMm: null, sebességMps: 0.2,
