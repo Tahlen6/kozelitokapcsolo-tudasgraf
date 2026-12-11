@@ -1,0 +1,241 @@
+kérdés,próba,típuskód,ítélet
+2,PVC céltárgy,IF5997,nem alkalmas
+2,PVC céltárgy,IME12-04BPSZW2S,nem alkalmas
+2,PVC céltárgy,IME30-38NPOZC0S,nem alkalmas
+2,PVC céltárgy,IGS204,nem alkalmas
+2,PVC céltárgy,IME08-02BPSZT0S,nem alkalmas
+2,PVC céltárgy,IG5954,nem alkalmas
+2,PVC céltárgy,IFT240,nem alkalmas
+2,PVC céltárgy,IES204,nem alkalmas
+2,PVC céltárgy,E2EC-C1R5D1,nem alkalmas
+2,PVC céltárgy,CM18-08BPP-EC1,alkalmas
+2,PVC céltárgy,CM18-12NNP-EC1,alkalmas
+2,PVC céltárgy,KG5043,alkalmas
+2,PVC céltárgy,KI5083,alkalmas
+2,PVC céltárgy,KG5065,alkalmas
+2,PVC céltárgy,IIW204,nem alkalmas
+3,"alumínium, 8 mm",IF5997,nem alkalmas
+3,"alumínium, 8 mm",IME12-04BPSZW2S,nem alkalmas
+3,"alumínium, 8 mm",IME30-38NPOZC0S,alkalmas
+3,"alumínium, 8 mm",IGS204,nem alkalmas
+3,"alumínium, 8 mm",IME08-02BPSZT0S,nem alkalmas
+3,"alumínium, 8 mm",IG5954,nem alkalmas
+3,"alumínium, 8 mm",IFT240,nem alkalmas
+3,"alumínium, 8 mm",IES204,nem alkalmas
+3,"alumínium, 8 mm",E2EC-C1R5D1,nem alkalmas
+3,"alumínium, 8 mm",CM18-08BPP-EC1,nem alkalmas
+3,"alumínium, 8 mm",CM18-12NNP-EC1,alkalmas
+3,"alumínium, 8 mm",KG5043,nem alkalmas
+3,"alumínium, 8 mm",KI5083,bizonytalan
+3,"alumínium, 8 mm",KG5065,bizonytalan
+3,"alumínium, 8 mm",IIW204,alkalmas
+4a,"süllyesztett, acéltartó",IF5997,alkalmas
+4a,"süllyesztett, acéltartó",IME12-04BPSZW2S,alkalmas
+4a,"süllyesztett, acéltartó",IME30-38NPOZC0S,nem alkalmas
+4a,"süllyesztett, acéltartó",IGS204,alkalmas
+4a,"süllyesztett, acéltartó",IME08-02BPSZT0S,alkalmas
+4a,"süllyesztett, acéltartó",IG5954,nem alkalmas
+4a,"süllyesztett, acéltartó",IFT240,alkalmas
+4a,"süllyesztett, acéltartó",IES204,alkalmas
+4a,"süllyesztett, acéltartó",E2EC-C1R5D1,alkalmas
+4a,"süllyesztett, acéltartó",CM18-08BPP-EC1,alkalmas
+4a,"süllyesztett, acéltartó",CM18-12NNP-EC1,nem alkalmas
+4a,"süllyesztett, acéltartó",KG5043,nem alkalmas
+4a,"süllyesztett, acéltartó",KI5083,nem alkalmas
+4a,"süllyesztett, acéltartó",KG5065,nem alkalmas
+4a,"süllyesztett, acéltartó",IIW204,alkalmas
+4a,"süllyesztett, PVC-tartó",IF5997,alkalmas
+4a,"süllyesztett, PVC-tartó",IME12-04BPSZW2S,alkalmas
+4a,"süllyesztett, PVC-tartó",IME30-38NPOZC0S,alkalmas
+4a,"süllyesztett, PVC-tartó",IGS204,alkalmas
+4a,"süllyesztett, PVC-tartó",IME08-02BPSZT0S,alkalmas
+4a,"süllyesztett, PVC-tartó",IG5954,alkalmas
+4a,"süllyesztett, PVC-tartó",IFT240,alkalmas
+4a,"süllyesztett, PVC-tartó",IES204,alkalmas
+4a,"süllyesztett, PVC-tartó",E2EC-C1R5D1,alkalmas
+4a,"süllyesztett, PVC-tartó",CM18-08BPP-EC1,alkalmas
+4a,"süllyesztett, PVC-tartó",CM18-12NNP-EC1,nem alkalmas
+4a,"süllyesztett, PVC-tartó",KG5043,nem alkalmas
+4a,"süllyesztett, PVC-tartó",KI5083,nem alkalmas
+4a,"süllyesztett, PVC-tartó",KG5065,nem alkalmas
+4a,"süllyesztett, PVC-tartó",IIW204,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IF5997,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IME12-04BPSZW2S,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IME30-38NPOZC0S,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IGS204,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IME08-02BPSZT0S,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IG5954,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IFT240,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IES204,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",E2EC-C1R5D1,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",CM18-08BPP-EC1,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",CM18-12NNP-EC1,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",KG5043,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",KI5083,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",KG5065,alkalmas
+5,"24 V DC, PLC-határ 1,5 mA",IIW204,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IF5997,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IME12-04BPSZW2S,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IME30-38NPOZC0S,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IGS204,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IME08-02BPSZT0S,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IG5954,nem alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IFT240,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IES204,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",E2EC-C1R5D1,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",CM18-08BPP-EC1,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",CM18-12NNP-EC1,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",KG5043,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",KI5083,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",KG5065,alkalmas
+5,"24 V DC, PLC-határ 0,9 mA",IIW204,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IF5997,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IME12-04BPSZW2S,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IME30-38NPOZC0S,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IGS204,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IME08-02BPSZT0S,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IG5954,nem alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IFT240,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IES204,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",E2EC-C1R5D1,nem alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",CM18-08BPP-EC1,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",CM18-12NNP-EC1,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",KG5043,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",KI5083,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",KG5065,alkalmas
+5,"24 V DC, PLC-határ 0,5 mA",IIW204,alkalmas
+6,vízsugaras mosás,IF5997,alkalmas
+6,vízsugaras mosás,IME12-04BPSZW2S,alkalmas
+6,vízsugaras mosás,IME30-38NPOZC0S,alkalmas
+6,vízsugaras mosás,IGS204,alkalmas
+6,vízsugaras mosás,IME08-02BPSZT0S,alkalmas
+6,vízsugaras mosás,IG5954,bizonytalan
+6,vízsugaras mosás,IFT240,bizonytalan
+6,vízsugaras mosás,IES204,alkalmas
+6,vízsugaras mosás,E2EC-C1R5D1,alkalmas
+6,vízsugaras mosás,CM18-08BPP-EC1,alkalmas
+6,vízsugaras mosás,CM18-12NNP-EC1,bizonytalan
+6,vízsugaras mosás,KG5043,alkalmas
+6,vízsugaras mosás,KI5083,alkalmas
+6,vízsugaras mosás,KG5065,alkalmas
+6,vízsugaras mosás,IIW204,alkalmas
+6,"nagynyomású, forró vizes mosás",IF5997,bizonytalan
+6,"nagynyomású, forró vizes mosás",IME12-04BPSZW2S,bizonytalan
+6,"nagynyomású, forró vizes mosás",IME30-38NPOZC0S,bizonytalan
+6,"nagynyomású, forró vizes mosás",IGS204,bizonytalan
+6,"nagynyomású, forró vizes mosás",IME08-02BPSZT0S,bizonytalan
+6,"nagynyomású, forró vizes mosás",IG5954,bizonytalan
+6,"nagynyomású, forró vizes mosás",IFT240,alkalmas
+6,"nagynyomású, forró vizes mosás",IES204,alkalmas
+6,"nagynyomású, forró vizes mosás",E2EC-C1R5D1,bizonytalan
+6,"nagynyomású, forró vizes mosás",CM18-08BPP-EC1,alkalmas
+6,"nagynyomású, forró vizes mosás",CM18-12NNP-EC1,alkalmas
+6,"nagynyomású, forró vizes mosás",KG5043,bizonytalan
+6,"nagynyomású, forró vizes mosás",KI5083,bizonytalan
+6,"nagynyomású, forró vizes mosás",KG5065,bizonytalan
+6,"nagynyomású, forró vizes mosás",IIW204,alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IF5997,alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IME12-04BPSZW2S,alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IME30-38NPOZC0S,nem alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IGS204,alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IME08-02BPSZT0S,alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IG5954,nem alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IFT240,nem alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IES204,alkalmas
+7,"2 m/s, 5 mm → 400 Hz",E2EC-C1R5D1,alkalmas
+7,"2 m/s, 5 mm → 400 Hz",CM18-08BPP-EC1,nem alkalmas
+7,"2 m/s, 5 mm → 400 Hz",CM18-12NNP-EC1,nem alkalmas
+7,"2 m/s, 5 mm → 400 Hz",KG5043,nem alkalmas
+7,"2 m/s, 5 mm → 400 Hz",KI5083,nem alkalmas
+7,"2 m/s, 5 mm → 400 Hz",KG5065,nem alkalmas
+7,"2 m/s, 5 mm → 400 Hz",IIW204,alkalmas
+9,"acél, 20 mm",IF5997,alkalmas
+9,"acél, 20 mm",IME12-04BPSZW2S,alkalmas
+9,"acél, 20 mm",IME30-38NPOZC0S,bizonytalan
+9,"acél, 20 mm",IGS204,bizonytalan
+9,"acél, 20 mm",IME08-02BPSZT0S,alkalmas
+9,"acél, 20 mm",IG5954,bizonytalan
+9,"acél, 20 mm",IFT240,alkalmas
+9,"acél, 20 mm",IES204,alkalmas
+9,"acél, 20 mm",E2EC-C1R5D1,alkalmas
+9,"acél, 20 mm",CM18-08BPP-EC1,bizonytalan
+9,"acél, 20 mm",CM18-12NNP-EC1,bizonytalan
+9,"acél, 20 mm",KG5043,bizonytalan
+9,"acél, 20 mm",KI5083,bizonytalan
+9,"acél, 20 mm",KG5065,bizonytalan
+9,"acél, 20 mm",IIW204,bizonytalan
+10,tengelyirányú megközelítés,IF5997,alkalmas
+10,tengelyirányú megközelítés,IME12-04BPSZW2S,alkalmas
+10,tengelyirányú megközelítés,IME30-38NPOZC0S,alkalmas
+10,tengelyirányú megközelítés,IGS204,alkalmas
+10,tengelyirányú megközelítés,IME08-02BPSZT0S,alkalmas
+10,tengelyirányú megközelítés,IG5954,alkalmas
+10,tengelyirányú megközelítés,IFT240,alkalmas
+10,tengelyirányú megközelítés,IES204,alkalmas
+10,tengelyirányú megközelítés,E2EC-C1R5D1,alkalmas
+10,tengelyirányú megközelítés,CM18-08BPP-EC1,alkalmas
+10,tengelyirányú megközelítés,CM18-12NNP-EC1,alkalmas
+10,tengelyirányú megközelítés,KG5043,alkalmas
+10,tengelyirányú megközelítés,KI5083,alkalmas
+10,tengelyirányú megközelítés,KG5065,alkalmas
+10,tengelyirányú megközelítés,IIW204,alkalmas
+10,oldalirányú megközelítés,IF5997,alkalmas
+10,oldalirányú megközelítés,IME12-04BPSZW2S,alkalmas
+10,oldalirányú megközelítés,IME30-38NPOZC0S,alkalmas
+10,oldalirányú megközelítés,IGS204,alkalmas
+10,oldalirányú megközelítés,IME08-02BPSZT0S,alkalmas
+10,oldalirányú megközelítés,IG5954,alkalmas
+10,oldalirányú megközelítés,IFT240,alkalmas
+10,oldalirányú megközelítés,IES204,alkalmas
+10,oldalirányú megközelítés,E2EC-C1R5D1,alkalmas
+10,oldalirányú megközelítés,CM18-08BPP-EC1,alkalmas
+10,oldalirányú megközelítés,CM18-12NNP-EC1,alkalmas
+10,oldalirányú megközelítés,KG5043,alkalmas
+10,oldalirányú megközelítés,KI5083,alkalmas
+10,oldalirányú megközelítés,KG5065,alkalmas
+10,oldalirányú megközelítés,IIW204,alkalmas
+13,PNP-bemenet,IF5997,nem alkalmas
+13,PNP-bemenet,IME12-04BPSZW2S,alkalmas
+13,PNP-bemenet,IME30-38NPOZC0S,alkalmas
+13,PNP-bemenet,IGS204,alkalmas
+13,PNP-bemenet,IME08-02BPSZT0S,alkalmas
+13,PNP-bemenet,IG5954,alkalmas
+13,PNP-bemenet,IFT240,alkalmas
+13,PNP-bemenet,IES204,alkalmas
+13,PNP-bemenet,E2EC-C1R5D1,bizonytalan
+13,PNP-bemenet,CM18-08BPP-EC1,alkalmas
+13,PNP-bemenet,CM18-12NNP-EC1,nem alkalmas
+13,PNP-bemenet,KG5043,alkalmas
+13,PNP-bemenet,KI5083,alkalmas
+13,PNP-bemenet,KG5065,alkalmas
+13,PNP-bemenet,IIW204,alkalmas
+14,"M12, A-kódolás, 4 érintkező",IF5997,nem alkalmas
+14,"M12, A-kódolás, 4 érintkező",IME12-04BPSZW2S,nem alkalmas
+14,"M12, A-kódolás, 4 érintkező",IME30-38NPOZC0S,bizonytalan
+14,"M12, A-kódolás, 4 érintkező",IGS204,nem alkalmas
+14,"M12, A-kódolás, 4 érintkező",IME08-02BPSZT0S,nem alkalmas
+14,"M12, A-kódolás, 4 érintkező",IG5954,nem alkalmas
+14,"M12, A-kódolás, 4 érintkező",IFT240,alkalmas
+14,"M12, A-kódolás, 4 érintkező",IES204,nem alkalmas
+14,"M12, A-kódolás, 4 érintkező",E2EC-C1R5D1,nem alkalmas
+14,"M12, A-kódolás, 4 érintkező",CM18-08BPP-EC1,bizonytalan
+14,"M12, A-kódolás, 4 érintkező",CM18-12NNP-EC1,bizonytalan
+14,"M12, A-kódolás, 4 érintkező",KG5043,nem alkalmas
+14,"M12, A-kódolás, 4 érintkező",KI5083,alkalmas
+14,"M12, A-kódolás, 4 érintkező",KG5065,alkalmas
+14,"M12, A-kódolás, 4 érintkező",IIW204,nem alkalmas
+15,−10 … +60 °C,IF5997,alkalmas
+15,−10 … +60 °C,IME12-04BPSZW2S,alkalmas
+15,−10 … +60 °C,IME30-38NPOZC0S,alkalmas
+15,−10 … +60 °C,IGS204,alkalmas
+15,−10 … +60 °C,IME08-02BPSZT0S,alkalmas
+15,−10 … +60 °C,IG5954,alkalmas
+15,−10 … +60 °C,IFT240,nem alkalmas
+15,−10 … +60 °C,IES204,alkalmas
+15,−10 … +60 °C,E2EC-C1R5D1,alkalmas
+15,−10 … +60 °C,CM18-08BPP-EC1,alkalmas
+15,−10 … +60 °C,CM18-12NNP-EC1,alkalmas
+15,−10 … +60 °C,KG5043,alkalmas
+15,−10 … +60 °C,KI5083,alkalmas
+15,−10 … +60 °C,KG5065,alkalmas
+15,−10 … +60 °C,IIW204,alkalmas
