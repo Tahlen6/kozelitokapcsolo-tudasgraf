@@ -54,9 +54,7 @@ Egy lekérdezést a lekérdezőablakba bemásolva lehet futtatni. A próbabemene
 `WHERE`-feltételben áll; ezt átírva más bemenettel is futtatható. Az 1. kérdés lekérdezése a bemenetet a gráfból
 olvassa (az esettanulmány három feladata), ezért a 3. betöltési lépés után futtatható.
 
-Lekérdezés az 1–10. és a 13–15. kérdéshez készült; a 4. kérdésnél csak az a) részhez. A 11. és a 12. kérdésre az
-
-1. kérdés lekérdezése felel (a `nemTeljesül` oszlop).
+Lekérdezés az 1–10. és a 13–15. kérdéshez készült; a 4. kérdésnél csak az a) részhez. A 11. és a 12. kérdésre az 1. kérdés lekérdezése felel (a `nemTeljesül` oszlop).
 
 **A két lekérdezéskészlet.** A `queries/` mappa lekérdezéseit az asszisztens írta, ezekkel készültek a dolgozat
 eredményei. A `queries/sajat/` lekérdezéseit én írtam az Aurában. A két készlet a `kereso/referencia.csv` mind a 16
