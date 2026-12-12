@@ -7,7 +7,7 @@ Cypher-lekérdezései, a paraméteralapú kereső és a kiértékelés szkriptje
 
 A dolgozathoz beadott állapotot a `v1.0` címke (tag) jelöli.
 
-Bemutató videó: _(a link később kerül ide)_
+Bemutató videó: https://youtu.be/pBcPCbAdIyo
 
 ## Környezet
 
